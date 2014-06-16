@@ -1,4 +1,3 @@
-## This document describes the VM release of the XXX version 1.4 beta
+## This page will be updated immediately after the corresponding article submission!
 
-Contact:
 
