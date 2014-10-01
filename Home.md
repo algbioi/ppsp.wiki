@@ -14,4 +14,3 @@ https://github.com/algbioi/ppsplus
 The k-mer counting algorithm:
 https://github.com/algbioi/kmer_counting
 
-*Note that this project will be moved to GitHub in the future.
