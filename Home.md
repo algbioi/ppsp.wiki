@@ -8,10 +8,10 @@ http://arxiv.org/abs/1406.7123
 
 ### Repositories
 
-##PPS+ python scripts:
+PPS+ python scripts:
 https://github.com/algbioi/ppsplus
 
-##The k-mer counting algorithm:
+The k-mer counting algorithm:
 https://github.com/algbioi/kmer_counting
 
 *Note that this project will be moved to GitHub in the future.
