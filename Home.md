@@ -1,4 +1,4 @@
-### *PPS+ Installation instructions
+### PPS+ Installation instructions
 
 http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt
 
