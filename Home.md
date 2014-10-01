@@ -2,7 +2,7 @@
 
 http://arxiv.org/abs/1406.7123
 
-### PPS+ Installation instructions
+### PPS+ VM Installation instructions
 
 http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt
 
