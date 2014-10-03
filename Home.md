@@ -18,6 +18,6 @@ https://github.com/algbioi/ppsplus
 The k-mer counting algorithm:
 https://github.com/algbioi/kmer_counting
 
-### PPS+ VM - alternative installation instructions
+### (PPS+ VM - alternative installation instructions)
 
 (http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt)
