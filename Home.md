@@ -2,7 +2,15 @@
 
 http://arxiv.org/abs/1406.7123
 
-### Repositories
+### Installation instructions, Tutorial
+
+https://github.com/algbioi/ppsp
+
+### Benchmark Datasets
+
+https://github.com/algbioi/datasets
+
+### Repositories (source code)
 
 PPS+ python scripts:
 https://github.com/algbioi/ppsplus
@@ -10,6 +18,6 @@ https://github.com/algbioi/ppsplus
 The k-mer counting algorithm:
 https://github.com/algbioi/kmer_counting
 
-### PPS+ VM Installation instructions
+# PPS+ VM alternative installation instructions
 
-http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt
+(http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt)
