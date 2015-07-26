@@ -21,3 +21,6 @@ https://github.com/algbioi/kmer_counting
 ### (PPS+ VM - alternative installation instructions)
 
 (http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt)
+
+### News
+There is an updated reference database available. Run "update -r NCBI201502" to get the new reference. The paths in the configuration file has to be set accordingly.
