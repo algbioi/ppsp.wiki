@@ -1,6 +1,7 @@
 ### Method description
 
-http://arxiv.org/abs/1406.7123
+The corresponding article will be published within the next days.
+Preprint (2014): http://arxiv.org/abs/1406.7123
 
 ### Installation instructions, Tutorial
 
