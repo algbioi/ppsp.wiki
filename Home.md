@@ -1,7 +1,5 @@
 ### Method description
 
-The corresponding article will be published within the next days.
-
 https://peerj.com/articles/1603/
 
 ### Installation instructions, Tutorial
