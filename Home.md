@@ -2,7 +2,7 @@
 
 The corresponding article will be published within the next days.
 
-Preprint (2014): http://arxiv.org/abs/1406.7123
+https://peerj.com/articles/1603/
 
 ### Installation instructions, Tutorial
 
