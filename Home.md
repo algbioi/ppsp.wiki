@@ -23,5 +23,6 @@ https://github.com/algbioi/kmer_counting
 (http://algbio.cs.uni-duesseldorf.de/software/ppsp/readme_vm_release.txt)
 
 ### News
+* PPS+ version 1.5c in a Docker container is in preparation, see: https://hub.docker.com/r/ivan737/ppsp/
 * There is an updated reference database available. Run "update -r NCBI201502" to get the new reference. The paths in the configuration file has to be set accordingly.
 * [How to add additional marker genes](https://github.com/algbioi/ppsp/wiki/Use-additional-marker-genes).
